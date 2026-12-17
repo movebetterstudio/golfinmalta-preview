@@ -7,7 +7,7 @@
 <title>Gift vouchers | Golf Academy Malta</title>
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
 <style>
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:#42506A;background:#fff;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;color:#0B1830;margin:0;letter-spacing:-.025em;line-height:1.08}
@@ -34,6 +34,27 @@ html{scroll-behavior:smooth}img{max-width:100%}
 
 .fl{display:grid;gap:6px;font-weight:600;color:#0B1830;font-size:14px}.fl input,.fl textarea{min-height:48px;border:1px solid #C9D5E4;border-radius:12px;padding:0 14px;font:inherit;font-weight:400}.fl textarea{padding:12px 14px;resize:vertical}
 button:disabled{cursor:not-allowed}
+
+.gv{container-type:inline-size;width:100%}
+.gv-c{position:relative;aspect-ratio:2/1;border-radius:3.2cqw;overflow:hidden;background:#0B1830;color:#fff;box-shadow:0 30px 60px rgba(11,24,48,.28);font-family:Inter,system-ui,sans-serif}
+.gv-c>img.gv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:18% 38%}
+.gv-c .gv-sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,24,48,0) 18%,rgba(11,24,48,.55) 42%,rgba(11,24,48,.93) 56%,#0B1830 100%)}
+.gv-p{position:absolute;top:0;bottom:8.4cqw;left:50%;right:0;padding:4.4cqw 4.6cqw 0 2.4cqw;display:flex;flex-direction:column}
+.gv-logo{width:27cqw;height:auto;display:block;margin-bottom:auto}
+.gv-k{font-family:Rajdhani,Inter,sans-serif;font-weight:700;font-size:2.1cqw;letter-spacing:.28em;text-transform:uppercase;color:#75BEE9;margin-top:2.6cqw}
+.gv-t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:4.3cqw;line-height:1.05;letter-spacing:-.02em;color:#fff;margin-top:.8cqw}
+.gv-s{font-size:1.75cqw;color:#C9D6E6;margin-top:.7cqw}
+.gv-f{display:grid;grid-template-columns:auto 1fr;gap:1.1cqw 1.6cqw;align-items:end;margin-top:2.4cqw;font-size:1.6cqw}
+.gv-f dt{font-family:Rajdhani,Inter,sans-serif;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#9FB3CC}
+.gv-f dd{margin:0;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:.3cqw;font-weight:600;color:#fff;min-height:2.3cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gv-m{font-size:1.55cqw;font-style:italic;color:#E4ECF6;margin-top:1.4cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gv-v{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding-bottom:3cqw;gap:2cqw}
+.gv-v b{font-family:Rajdhani,Inter,sans-serif;font-weight:700;font-size:7cqw;line-height:.85;color:#fff}
+.gv-v span{font-family:Rajdhani,Inter,sans-serif;font-weight:600;font-size:1.6cqw;letter-spacing:.12em;text-transform:uppercase;color:#9FB3CC;text-align:right;line-height:1.5}
+.gv-v span em{font-style:normal;color:#75BEE9;letter-spacing:.08em}
+.gv-b{position:absolute;left:0;right:0;bottom:0;height:8.4cqw;background:#1F4FA3;display:flex;align-items:center;justify-content:space-between;padding:0 4.6cqw;font-size:1.65cqw;color:#fff;gap:2cqw}
+.gv-b strong{font-family:Rajdhani,Inter,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:1.8cqw}
+.gv-tag{position:absolute;left:4.4cqw;top:4.4cqw;font-family:Rajdhani,Inter,sans-serif;font-weight:700;font-size:1.7cqw;letter-spacing:.18em;text-transform:uppercase;background:rgba(11,24,48,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.7cqw 1.6cqw}
 </style>
 </head>
 <body>
@@ -58,14 +79,14 @@ button:disabled{cursor:not-allowed}
 </div>
 </div>
 <main>
-<section style="position:relative;overflow:hidden;background:#0B1830">
-<img src="img/hero-course.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35">
+<section style="position:relative;overflow:hidden;background:radial-gradient(circle at 78% 45%,#1F4FA3 0%,#0B1830 62%)">
 <div style="position:relative;max-width:1280px;margin:0 auto;padding:88px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:48px;align-items:center">
-<div><p class="eyebrow" style="color:#9FD3F2">Gift vouchers</p>
+<div><p class="eyebrow" style="color:#9FD3F2">Golf Academy Malta · Gift vouchers</p>
 <h1 style="color:#fff;font-size:clamp(40px,5vw,72px);margin-bottom:18px">Give the gift of better golf.</h1>
 <p style="color:#E4ECF6;font-size:19px;line-height:1.6;margin-bottom:28px">A lesson with a PGA professional in the Maltese sun. Delivered by email in minutes, or printed at home.</p>
+<p style="font-family:Rajdhani,Inter,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#75BEE9;font-size:15px;margin-bottom:28px">Lesson vouchers from €50 · Valid 12 months · Instant e-voucher</p>
 <a class="btn" href="#build">Create a voucher</a></div>
-<div id="heroCard"></div>
+<div id="heroCard" style="transform:rotate(-2deg)"></div>
 </div>
 </section>
 <div style="background:#FFF6E0;color:#5C4300;text-align:center;font-size:14px;font-weight:600;padding:10px 16px">Demo: no payment is taken and no voucher is issued.</div>
@@ -164,12 +185,23 @@ const S={type:'lesson',pick:'L1',amount:100,custom:'',to:'',from:'',msg:'',del:'
 const $=id=>document.getElementById(id);const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const chip=(on)=>`min-height:44px;padding:0 18px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer;${on?'background:#0B1830;color:#fff;border:1px solid #0B1830':'background:#fff;color:#0B1830;border:1px solid #C9D5E4'}`;
 const opt=(on)=>`display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:18px;border-radius:16px;cursor:pointer;font:inherit;background:${on?'#EEF7FD':'#fff'};border:2px solid ${on?'#75BEE9':'#E3E9F1'}`;
-function value(){if(S.type==='lesson'){const l=LESSONS.find(x=>x.id===S.pick);return{title:l.t,sub:l.m,price:l.p}}const a=S.amount==='custom'?Math.max(0,parseInt(S.custom)||0):S.amount;return{title:'€'+a+' gift voucher',sub:'For any lesson, course or shop item',price:a}}
-function cardHTML(big){const v=value();return `<div style="position:relative;overflow:hidden;border-radius:24px;background:#0B1830;color:#fff;padding:${big?36:28}px;aspect-ratio:1.6/1;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 60px rgba(11,24,48,.35)">
-<svg aria-hidden="true" viewBox="0 0 200 200" style="position:absolute;right:-40px;top:-40px;width:220px;opacity:.18"><circle cx="100" cy="100" r="90" fill="none" stroke="#75BEE9" stroke-width="14"/><circle cx="100" cy="100" r="55" fill="none" stroke="#75BEE9" stroke-width="8"/></svg>
-<div style="display:flex;justify-content:space-between;align-items:center;position:relative"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16px">Golf Academy <span style="color:#75BEE9">Malta</span></span><span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9FD3F2">Gift voucher</span></div>
-<div style="position:relative"><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:${big?30:24}px;font-weight:800;line-height:1.1">${esc(v.title)}</p><p style="color:#B9C6D8;margin-top:6px;font-size:14px">${esc(v.sub)}</p>${S.msg?`<p style="margin-top:10px;font-size:14px;font-style:italic;color:#E4ECF6">“${esc(S.msg)}”</p>`:''}</div>
-<div style="display:flex;justify-content:space-between;align-items:flex-end;font-size:13px;position:relative;gap:12px"><span>For <strong>${esc(S.to)||'…'}</strong><br>From <strong>${esc(S.from)||'…'}</strong></span><span style="font-family:monospace;color:#9FD3F2">${S.done||'GAM-XXXX-XXXX'}</span></div></div>`}
+function value(){if(S.type==='lesson'){const l=LESSONS.find(x=>x.id===S.pick);return{title:l.t,sub:l.m,price:l.p}}const a=S.amount==='custom'?Math.max(0,parseInt(S.custom)||0):S.amount;return{title:'Golf voucher',sub:'For any lesson, course or service',price:a}}
+function validUntil(){const d=new Date();d.setFullYear(d.getFullYear()+1);return d.toLocaleDateString('en-GB')}
+function cardHTML(big){const v=value();return `<div class="gv"><div class="gv-c" role="img" aria-label="Gift voucher: ${esc(v.title)}">
+<img class="gv-bg" src="img/range-swing.jpg" alt="">
+<div class="gv-sh"></div>
+<span class="gv-tag">PGA coaching · Malta</span>
+<div class="gv-p">
+<img class="gv-logo" src="img/gam-logo-horizontal-reversed.svg" alt="Golf Academy Malta">
+<p class="gv-k">Gift voucher</p>
+<p class="gv-t">${esc(v.title)}</p>
+<p class="gv-s">${esc(v.sub)}</p>
+<dl class="gv-f"><dt>To</dt><dd>${esc(S.to)||"&nbsp;"}</dd><dt>From</dt><dd>${esc(S.from)||"&nbsp;"}</dd></dl>
+${S.msg?`<p class="gv-m">“${esc(S.msg)}”</p>`:""}
+<div class="gv-v"><b>€${v.price}</b><span>Valid until ${validUntil()}<br><em>${S.done||"GAM-XXXX-XXXX"}</em></span></div>
+</div>
+<div class="gv-b"><strong>Royal Malta Golf Club, Marsa</strong><span>golfinmalta.com · +356 9942 2169</span></div>
+</div></div>`}
 function draw(){
 $('typeTabs').innerHTML=`<button type="button" data-type="lesson" aria-pressed="${S.type==='lesson'}" style="${chip(S.type==='lesson')}">A lesson</button><button type="button" data-type="amount" aria-pressed="${S.type==='amount'}" style="${chip(S.type==='amount')}">An amount</button>`;
 $('choices').innerHTML=S.type==='lesson'?LESSONS.map(l=>`<button type="button" data-pick="${l.id}" style="${opt(S.pick===l.id)}"><span style="font-weight:700;color:#0B1830">${l.t}</span><span style="font-size:14px">${l.m}</span><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:22px;color:#0B1830;margin-top:4px">€${l.p}</span></button>`).join(''):AMOUNTS.map(a=>`<button type="button" data-amt="${a}" style="${opt(S.amount===a)}"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:26px;color:#0B1830">€${a}</span><span style="font-size:14px">Any lesson or shop item</span></button>`).join('')+`<label style="${opt(S.amount==='custom')};cursor:text"><span style="font-weight:700;color:#0B1830">Other amount</span><input data-v="custom" data-amtc type="number" min="20" step="5" placeholder="€" value="${esc(S.custom)}" style="min-height:40px;width:100%;border:1px solid #C9D5E4;border-radius:10px;padding:0 10px;font:inherit"></label>`;

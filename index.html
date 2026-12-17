@@ -7,7 +7,7 @@
 <title>Golf coaching in Malta | Golf Academy Malta</title>
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
 <style>
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:#42506A;background:#fff;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;color:#0B1830;margin:0;letter-spacing:-.025em;line-height:1.08}
@@ -39,6 +39,27 @@ button:disabled{cursor:not-allowed}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;display:block}
 .giftband{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 @media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.giftband{grid-template-columns:1fr;gap:40px}}
+
+.gv{container-type:inline-size;width:100%}
+.gv-c{position:relative;aspect-ratio:2/1;border-radius:3.2cqw;overflow:hidden;background:#0B1830;color:#fff;box-shadow:0 30px 60px rgba(11,24,48,.28);font-family:Inter,system-ui,sans-serif}
+.gv-c>img.gv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:18% 38%}
+.gv-c .gv-sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,24,48,0) 18%,rgba(11,24,48,.55) 42%,rgba(11,24,48,.93) 56%,#0B1830 100%)}
+.gv-p{position:absolute;top:0;bottom:8.4cqw;left:50%;right:0;padding:4.4cqw 4.6cqw 0 2.4cqw;display:flex;flex-direction:column}
+.gv-logo{width:27cqw;height:auto;display:block;margin-bottom:auto}
+.gv-k{font-family:Rajdhani,Inter,sans-serif;font-weight:700;font-size:2.1cqw;letter-spacing:.28em;text-transform:uppercase;color:#75BEE9;margin-top:2.6cqw}
+.gv-t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:4.3cqw;line-height:1.05;letter-spacing:-.02em;color:#fff;margin-top:.8cqw}
+.gv-s{font-size:1.75cqw;color:#C9D6E6;margin-top:.7cqw}
+.gv-f{display:grid;grid-template-columns:auto 1fr;gap:1.1cqw 1.6cqw;align-items:end;margin-top:2.4cqw;font-size:1.6cqw}
+.gv-f dt{font-family:Rajdhani,Inter,sans-serif;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#9FB3CC}
+.gv-f dd{margin:0;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:.3cqw;font-weight:600;color:#fff;min-height:2.3cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gv-m{font-size:1.55cqw;font-style:italic;color:#E4ECF6;margin-top:1.4cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gv-v{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;padding-bottom:3cqw;gap:2cqw}
+.gv-v b{font-family:Rajdhani,Inter,sans-serif;font-weight:700;font-size:7cqw;line-height:.85;color:#fff}
+.gv-v span{font-family:Rajdhani,Inter,sans-serif;font-weight:600;font-size:1.6cqw;letter-spacing:.12em;text-transform:uppercase;color:#9FB3CC;text-align:right;line-height:1.5}
+.gv-v span em{font-style:normal;color:#75BEE9;letter-spacing:.08em}
+.gv-b{position:absolute;left:0;right:0;bottom:0;height:8.4cqw;background:#1F4FA3;display:flex;align-items:center;justify-content:space-between;padding:0 4.6cqw;font-size:1.65cqw;color:#fff;gap:2cqw}
+.gv-b strong{font-family:Rajdhani,Inter,sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:1.8cqw}
+.gv-tag{position:absolute;left:4.4cqw;top:4.4cqw;font-family:Rajdhani,Inter,sans-serif;font-weight:700;font-size:1.7cqw;letter-spacing:.18em;text-transform:uppercase;background:rgba(11,24,48,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.7cqw 1.6cqw}
 </style>
 </head>
 <body>
@@ -154,13 +175,21 @@ button:disabled{cursor:not-allowed}
 <p style="font-size:18px;line-height:1.6;margin-bottom:28px;max-width:520px">A lesson with Henning or any amount, sent by email in minutes with a personal message. Valid for 12 months.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="vouchers.html">Buy a voucher</a><a class="btn-line" href="shop.html">Visit the shop</a></div>
 </div>
-<a href="vouchers.html" aria-label="Create a gift voucher" style="display:block;text-decoration:none;position:relative;aspect-ratio:16/10;border-radius:24px;overflow:hidden;background:#0B1830;box-shadow:0 30px 60px rgba(11,24,48,.18)">
-<img src="img/hero-course.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35">
-<div style="position:absolute;inset:0;padding:clamp(20px,3.5vw,36px);display:flex;flex-direction:column;justify-content:space-between;color:#fff">
-<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:18px">Golf Academy <span style="color:#75BEE9">Malta</span></span><span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9FD3F2">Gift voucher</span></div>
-<div><p style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(24px,3vw,36px);color:#fff">Individual lesson</p><p style="color:#C9D6E6;margin-top:4px">45 min with Henning · €70</p></div>
-<div style="display:flex;justify-content:space-between;font-size:13px;color:#C9D6E6"><span>For you, from us</span><span style="font-family:monospace">GAM-XXXX-XXXX</span></div>
-</div></a>
+<a href="vouchers.html" aria-label="Create a gift voucher" style="display:block;text-decoration:none;transform:rotate(-2deg)"><div class="gv"><div class="gv-c" role="img" aria-label="Gift voucher: Individual lesson">
+<img class="gv-bg" src="img/range-swing.jpg" alt="">
+<div class="gv-sh"></div>
+<span class="gv-tag">PGA coaching · Malta</span>
+<div class="gv-p">
+<img class="gv-logo" src="img/gam-logo-horizontal-reversed.svg" alt="Golf Academy Malta">
+<p class="gv-k">Gift voucher</p>
+<p class="gv-t">Individual lesson</p>
+<p class="gv-s">45 minutes one-to-one with Henning</p>
+<dl class="gv-f"><dt>To</dt><dd>Your golfer</dd><dt>From</dt><dd>&nbsp;</dd></dl>
+
+<div class="gv-v"><b>€70</b><span>Valid for 12 months<br><em>GAM-XXXX-XXXX</em></span></div>
+</div>
+<div class="gv-b"><strong>Royal Malta Golf Club, Marsa</strong><span>golfinmalta.com · +356 9942 2169</span></div>
+</div></div></a>
 </div>
 </section>
 <section style="max-width:1280px;margin:0 auto;padding:112px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:64px">
