@@ -31,6 +31,9 @@ details p{margin-top:12px;line-height:1.7}
 html{scroll-behavior:smooth}img{max-width:100%}
 
 @media(max-width:860px){nav[aria-label=Main]{flex-wrap:nowrap!important;overflow-x:auto;width:100%;scrollbar-width:none;padding-bottom:2px}nav[aria-label=Main] a{flex:none}}
+
+.fl{display:grid;gap:6px;font-weight:600;color:#0B1830;font-size:14px}.fl input,.fl textarea{min-height:48px;border:1px solid #C9D5E4;border-radius:12px;padding:0 14px;font:inherit;font-weight:400}.fl textarea{padding:12px 14px;resize:vertical}
+button:disabled{cursor:not-allowed}
 </style>
 </head>
 <body>
@@ -44,12 +47,11 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px">
 <a href="lessons.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;background:#EEF4FB;color:#1F4FA3" aria-current="page">Lessons</a>
 <a href="junior-golf.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Juniors</a>
-<a href="custom-fitting.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Fitting</a>
 <a href="golf-holidays.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Golf holidays</a>
-<a href="corporate-days.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Corporate</a>
+<a href="vouchers.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Gift vouchers</a>
+<a href="shop.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Shop</a>
 <a href="about.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">About</a>
 <a href="contact.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Contact</a>
-
 <a href="book.html" style="margin-left:8px;display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#75BEE9;color:#0B1830;font-weight:700;font-size:15px;text-decoration:none">Book a lesson</a>
 </nav>
 </div>
@@ -57,7 +59,7 @@ html{scroll-behavior:smooth}img{max-width:100%}
 </div>
 <main>
 <section style="background:#F6F8FB">
-<div style="max-width:1280px;margin:0 auto;padding:96px 24px 72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:56px;align-items:center">
+<div style="max-width:1280px;margin:0 auto;padding:96px 24px 72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:56px;align-items:center">
 <div>
 <p class="eyebrow">Lessons &amp; courses</p>
 <h1 style="font-size:clamp(44px,5.2vw,76px);margin-bottom:22px">Lessons with a PGA professional</h1>
@@ -73,7 +75,7 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <div><p class="eyebrow">Individual coaching</p><h2 style="font-size:clamp(34px,3.6vw,50px)">Choose your lesson</h2></div>
 <p style="font-size:15px">Prices shown: <strong style="color:#0B1830">non-member</strong> / RMGC member. Pre-payment confirms your booking.</p>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:20px">
 <article class="card" style="border:2px solid #75BEE9;position:relative"><span class="tag" style="position:absolute;top:-13px;left:24px;background:#75BEE9;color:#0B1830">Most popular</span><h3 style="font-size:22px">Individual lesson</h3><p>45 min · 1 person · any level</p><p><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:40px;font-weight:800;color:#0B1830">€70</span> <span>/ €60 member</span></p><a class="btn" href="book.html" style="margin-top:auto">Book</a></article>
 <article class="card"><h3 style="font-size:22px">Couple’s lesson</h3><p>45 min · 2 people · share with a partner or friend</p><p><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:40px;font-weight:800;color:#0B1830">€80</span> <span>/ €70 member</span></p><a class="btn-line" href="book.html" style="margin-top:auto;justify-content:center">Book</a></article>
 <article class="card"><h3 style="font-size:22px">FlightScope session</h3><p>60 min · ball and club data: speed, launch, spin, carry</p><p><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:40px;font-weight:800;color:#0B1830">€90</span> <span>/ €80 member</span></p><a class="btn-line" href="book.html" style="margin-top:auto;justify-content:center">Book</a></article>
@@ -86,7 +88,7 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <section style="background:#0B1830">
 <div style="max-width:1280px;margin:0 auto;padding:96px 24px">
 <div style="max-width:640px;margin-bottom:40px"><p class="eyebrow" style="color:#9FD3F2">Packages</p><h2 style="font-size:clamp(34px,3.6vw,50px);color:#fff">Save with a lesson package</h2></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px">
 <div style="background:#13264A;border-radius:22px;padding:28px"><p style="color:#9FD3F2;font-weight:600">Half day of golf</p><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;font-weight:800;color:#fff;margin:8px 0">€120</p><p style="color:#B9C6D8;line-height:1.6">2 × 45 min, equipment and balls included, stay and practise after.</p></div>
 <div style="background:#13264A;border-radius:22px;padding:28px"><p style="color:#9FD3F2;font-weight:600">Full day of golf</p><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;font-weight:800;color:#fff;margin:8px 0">€210</p><p style="color:#B9C6D8;line-height:1.6">4 × 45 min, equipment and balls included, stay and practise after.</p></div>
 <div style="background:#13264A;border-radius:22px;padding:28px"><p style="color:#9FD3F2;font-weight:600">5 + 1 free lessons</p><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;font-weight:800;color:#fff;margin:8px 0">€350</p><p style="color:#B9C6D8;line-height:1.6">€300 for RMGC members. Any level.</p></div>
@@ -97,7 +99,7 @@ html{scroll-behavior:smooth}img{max-width:100%}
 
 <section id="courses" style="max-width:1280px;margin:0 auto;padding:96px 24px">
 <div style="max-width:720px;margin-bottom:40px"><p class="eyebrow">Group classes &amp; courses</p><h2 style="font-size:clamp(34px,3.6vw,50px);margin-bottom:16px">New to golf? Start here.</h2><p style="font-size:18px;line-height:1.65">From grip, stance and posture to playing on the course. Courses include equipment, on-course tuition, rules and etiquette, and use of the practice facilities.</p></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:20px">
 <article class="card" style="background:#F6F8FB;border:0"><span class="tag" style="align-self:flex-start">8 group sessions · 3 months</span><h3 style="font-size:24px">3-Month Induction Course</h3><p style="line-height:1.6">8 × 60 min group sessions, plus 3-month membership of the Marsa Sports Club. €200 off your RMGC membership if you join after.*</p><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;font-weight:800;color:#0B1830">€495 <span style="font-size:16px;font-weight:600;color:#42506A">per person</span></p><a class="more" href="book.html">Join a group class →</a></article>
 <article class="card" style="background:#F6F8FB;border:0"><span class="tag" style="align-self:flex-start">8 private sessions · 3 months</span><h3 style="font-size:24px">VIP 3-Month Induction</h3><p style="line-height:1.6">8 × 45 min individual sessions, plus 3-month membership of the Marsa Sports Club and daily practice access.</p><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;font-weight:800;color:#0B1830">€595</p><a class="more" href="book.html">Book VIP induction →</a></article>
 <article class="card" style="background:#F6F8FB;border:0"><span class="tag" style="align-self:flex-start">5 days</span><h3 style="font-size:24px">Beginners group tuition</h3><p style="line-height:1.6">Grip, stance, posture, balance and rhythm, with the option to take the Greencard / Handicap / Platzreife test.</p><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;font-weight:800;color:#0B1830">€495 <span style="font-size:16px;font-weight:600;color:#42506A">per person</span></p><a class="more" href="book.html">Book →</a></article>
@@ -124,7 +126,7 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <p style="margin:0;font-family:'Plus Jakarta Sans',sans-serif;font-size:36px;font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.1;max-width:620px">Ready to play better golf in the Maltese sun?</p>
 <a href="book.html" style="display:inline-flex;align-items:center;min-height:52px;padding:0 30px;border-radius:999px;background:#75BEE9;color:#0B1830;font-weight:700;font-size:16px;text-decoration:none">Book a lesson</a>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;padding:48px 0">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:40px;padding:48px 0">
 <div style="display:flex;flex-direction:column;gap:10px">
 <p style="margin:0 0 6px;color:#fff;font-weight:700">Golf Academy Malta</p>
 <p style="margin:0;line-height:1.7">Royal Malta Golf Club<br>Aldo Moro Rd, Marsa MRS 9064</p>
@@ -136,6 +138,8 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <a href="junior-golf.html" style="color:#B9C6D8;text-decoration:none">Junior Academy</a>
 <a href="custom-fitting.html" style="color:#B9C6D8;text-decoration:none">Custom fitting</a>
 <a href="book.html" style="color:#B9C6D8;text-decoration:none">Book online</a>
+<a href="vouchers.html" style="color:#B9C6D8;text-decoration:none">Gift vouchers</a>
+<a href="shop.html" style="color:#B9C6D8;text-decoration:none">Pro shop</a>
 </div>
 <div style="display:flex;flex-direction:column;gap:10px">
 <p style="margin:0 0 6px;color:#fff;font-weight:700">Experiences</p>

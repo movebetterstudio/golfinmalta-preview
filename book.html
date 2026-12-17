@@ -31,6 +31,9 @@ details p{margin-top:12px;line-height:1.7}
 html{scroll-behavior:smooth}img{max-width:100%}
 
 @media(max-width:860px){nav[aria-label=Main]{flex-wrap:nowrap!important;overflow-x:auto;width:100%;scrollbar-width:none;padding-bottom:2px}nav[aria-label=Main] a{flex:none}}
+
+.fl{display:grid;gap:6px;font-weight:600;color:#0B1830;font-size:14px}.fl input,.fl textarea{min-height:48px;border:1px solid #C9D5E4;border-radius:12px;padding:0 14px;font:inherit;font-weight:400}.fl textarea{padding:12px 14px;resize:vertical}
+button:disabled{cursor:not-allowed}
 </style>
 </head>
 <body>
@@ -44,12 +47,11 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px">
 <a href="lessons.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Lessons</a>
 <a href="junior-golf.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Juniors</a>
-<a href="custom-fitting.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Fitting</a>
 <a href="golf-holidays.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Golf holidays</a>
-<a href="corporate-days.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Corporate</a>
+<a href="vouchers.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Gift vouchers</a>
+<a href="shop.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Shop</a>
 <a href="about.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">About</a>
 <a href="contact.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#0B1830">Contact</a>
-
 <a href="book.html" style="margin-left:8px;display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#75BEE9;color:#0B1830;font-weight:700;font-size:15px;text-decoration:none">Book a lesson</a>
 </nav>
 </div>
@@ -155,15 +157,15 @@ function tpl(v){return `
 <div style="display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start">
 <div style="flex:999 1 560px;min-width:0;background:#fff;border:1px solid #E3E9F1;border-radius:24px;padding:clamp(20px,4vw,36px);box-sizing:border-box">
 ${v.is1?`<h2 style="font-size:28px;margin-bottom:6px">What would you like to book?</h2><p style="margin-bottom:24px">All coaching is with Henning Schulze-Doering, PGA professional.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">${v.services.map(sv=>`<button type="button" data-a="${act(sv.pick)}" style="${sv.style}"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;color:#0B1830">${sv.title}</span><span style="line-height:1.5;color:#42506A">${sv.desc}</span><span style="font-weight:700;color:#1F4FA3">${sv.from}</span></button>`).join('')}</div>`:''}
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px">${v.services.map(sv=>`<button type="button" data-a="${act(sv.pick)}" style="${sv.style}"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;color:#0B1830">${sv.title}</span><span style="line-height:1.5;color:#42506A">${sv.desc}</span><span style="font-weight:700;color:#1F4FA3">${sv.from}</span></button>`).join('')}</div>`:''}
 ${v.is2?`<h2 style="font-size:28px;margin-bottom:24px">Choose your ${v.optNoun}</h2><div style="display:grid;gap:12px">${v.options.map(o=>`<button type="button" data-a="${act(o.pick)}" style="${o.style}"><span style="display:grid;gap:4px;text-align:left"><span style="font-weight:700;color:#0B1830;font-size:17px">${o.title}</span><span style="color:#42506A;font-size:14px">${o.meta}</span></span><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:22px;color:#0B1830;white-space:nowrap">${o.price}</span></button>`).join('')}</div>
 ${v.showMember?`<fieldset style="border:0;padding:0;margin:28px 0 0"><legend style="font-weight:700;color:#0B1830;margin-bottom:10px">Are you a Royal Malta Golf Club member?</legend><div style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" data-a="${act(v.setNonMember)}" style="${v.nonMemberStyle}">No, visitor / non-member</button><button type="button" data-a="${act(v.setMember)}" style="${v.memberStyle}">Yes, RMGC member</button></div></fieldset>`:''}
 ${v.showPeople?`<div style="margin-top:28px"><p style="font-weight:700;color:#0B1830;margin-bottom:10px">How many people? <span style="font-weight:400;color:#42506A">(${v.peopleRange})</span></p><div style="display:inline-flex;align-items:center;gap:6px;border:1px solid #C9D5E4;border-radius:999px;padding:4px"><button type="button" aria-label="Fewer people" data-a="${act(v.dec)}" style="width:44px;height:44px;border-radius:50%;border:0;background:#EEF4FB;color:#0B1830;font-size:22px;cursor:pointer">−</button><span style="min-width:48px;text-align:center;font-weight:800;font-size:20px;color:#0B1830">${v.people}</span><button type="button" aria-label="More people" data-a="${act(v.inc)}" style="width:44px;height:44px;border-radius:50%;border:0;background:#EEF4FB;color:#0B1830;font-size:22px;cursor:pointer">+</button></div></div>`:''}`:''}
 ${v.is3?`<h2 style="font-size:28px;margin-bottom:6px">Pick a date and time</h2><p style="margin-bottom:22px">Times shown are free slots (sample availability for this preview).</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-bottom:28px">${v.dates.map(d=>`<button type="button" data-a="${act(d.pick)}" style="${d.style}"><span style="font-size:12px;font-weight:600">${d.dow}</span><span style="font-size:22px;font-weight:800">${d.day}</span><span style="font-size:12px">${d.mon}</span></button>`).join('')}</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(78px,100%),1fr));gap:8px;margin-bottom:28px">${v.dates.map(d=>`<button type="button" data-a="${act(d.pick)}" style="${d.style}"><span style="font-size:12px;font-weight:600">${d.dow}</span><span style="font-size:22px;font-weight:800">${d.day}</span><span style="font-size:12px">${d.mon}</span></button>`).join('')}</div>
 <p style="font-weight:700;color:#0B1830;margin-bottom:10px">${v.dateLabel}</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px">${v.times.map(t=>`<button type="button" data-a="${act(t.pick)}" ${t.off?'disabled':''} style="${t.style}">${t.t}</button>`).join('')}</div>`:''}
-${v.is4?`<h2 style="font-size:28px;margin-bottom:24px">Your details</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(96px,100%),1fr));gap:8px">${v.times.map(t=>`<button type="button" data-a="${act(t.pick)}" ${t.off?'disabled':''} style="${t.style}">${t.t}</button>`).join('')}</div>`:''}
+${v.is4?`<h2 style="font-size:28px;margin-bottom:24px">Your details</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px">
 <label style="${L}">Full name${inp('name','text','name')}</label>
 <label style="${L}">Email${inp('email','email','email')}</label>
 <label style="${L}">Mobile (for reminders)${inp('phone','tel','tel')}</label>
