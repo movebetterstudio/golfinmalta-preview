@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Pro shop (demo) | Golf Academy Malta</title>
+<title>Shop (demo) | Golf Academy Malta</title>
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -60,19 +60,19 @@ button:disabled{cursor:not-allowed}
 <main>
 <section style="background:#0B1830">
 <div style="max-width:1280px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
-<div style="max-width:720px"><p class="eyebrow" style="color:#9FD3F2">Pro shop · Royal Malta Golf Club</p>
-<h1 style="color:#fff;font-size:clamp(40px,5vw,68px);margin-bottom:16px">Gear chosen by your coach.</h1>
-<p style="color:#C9D6E6;font-size:18px;line-height:1.6">Balls, gloves, wedges, putters and training aids from our partner brands. Collect at the club or get it delivered in Malta.</p></div>
+<div style="max-width:720px"><p class="eyebrow" style="color:#9FD3F2">Shop · Golf Academy Malta</p>
+<h1 style="color:#fff;font-size:clamp(40px,5vw,68px);margin-bottom:16px">Lessons, vouchers and club care, in one place.</h1>
+<p style="color:#C9D6E6;font-size:18px;line-height:1.6">Buy lesson packages, FlightScope sessions, fittings, regripping and gift vouchers online, then pick your time or drop your clubs at the club.</p></div>
 <button type="button" class="btn" id="openCart">Cart · <span id="cartCount">0</span></button>
 </div>
 </section>
-<div style="background:#FFF6E0;color:#5C4300;text-align:center;font-size:14px;font-weight:600;padding:10px 16px">Demo shop: products and prices are examples, and nothing is charged.</div>
+<div style="background:#FFF6E0;color:#5C4300;text-align:center;font-size:14px;font-weight:600;padding:10px 16px">Demo shop: prices for regripping and club repairs are examples, and nothing is charged.</div>
 <section style="max-width:1280px;margin:0 auto;padding:48px 24px 96px">
-<div id="filters" role="toolbar" aria-label="Filter products" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px"></div>
-<div id="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:20px"></div>
+<div id="filters" role="toolbar" aria-label="Filter services" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px"></div>
+<div id="grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px"></div>
 <div class="card" style="margin-top:48px;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:#F6F8FB;border:0;padding:32px">
-<div style="max-width:640px"><h2 style="font-size:28px;margin-bottom:8px">Not sure what fits?</h2><p style="line-height:1.6">Book a fitting first. Your fitting fee comes off fitted clubs you order through the academy.</p></div>
-<a class="btn" href="custom-fitting.html">Book a fitting</a></div>
+<div style="max-width:640px"><h2 style="font-size:28px;margin-bottom:8px">Not sure where to start?</h2><p style="line-height:1.6">Book one lesson and Henning will tell you what will help your game most.</p></div>
+<a class="btn" href="book.html">Book a lesson</a></div>
 </section>
 <dialog id="qv" style="border:0;border-radius:24px;padding:0;max-width:860px;width:calc(100% - 32px)"></dialog>
 <div id="drawer" aria-hidden="true" style="position:fixed;inset:0;z-index:50;display:none">
@@ -104,7 +104,7 @@ button:disabled{cursor:not-allowed}
 <a href="custom-fitting.html" style="color:#B9C6D8;text-decoration:none">Custom fitting</a>
 <a href="book.html" style="color:#B9C6D8;text-decoration:none">Book online</a>
 <a href="vouchers.html" style="color:#B9C6D8;text-decoration:none">Gift vouchers</a>
-<a href="shop.html" style="color:#B9C6D8;text-decoration:none">Pro shop</a>
+<a href="shop.html" style="color:#B9C6D8;text-decoration:none">Shop</a>
 </div>
 <div style="display:flex;flex-direction:column;gap:10px">
 <p style="margin:0 0 6px;color:#fff;font-weight:700">Experiences</p>
@@ -127,42 +127,41 @@ button:disabled{cursor:not-allowed}
 
 
 <script>
-const ICON={ball:'<circle cx="32" cy="32" r="20"/><circle cx="26" cy="26" r="1.5"/><circle cx="34" cy="24" r="1.5"/><circle cx="38" cy="32" r="1.5"/><circle cx="30" cy="34" r="1.5"/><circle cx="24" cy="38" r="1.5"/>',
-glove:'<path d="M22 50V30l-4-8 4-2 4 8V14h4v14V10h4v18V12h4v16V16h4v22c0 8-4 12-10 12z"/>',
-wedge:'<path d="M40 8 28 44"/><path d="M28 44c-6 2-12 2-14 6s6 6 14 4 6-8 0-10z"/>',
-putter:'<path d="M38 8 32 46"/><rect x="18" y="46" width="24" height="8" rx="3"/>',
-aid:'<path d="M12 48h40"/><path d="M20 48V30M32 48V22M44 48V36"/>',
-cap:'<path d="M14 40c0-12 8-20 18-20s18 8 18 20z"/><path d="M14 40h34l8 4H14z"/>',
-towel:'<rect x="18" y="12" width="28" height="40" rx="3"/><path d="M18 20h28M18 44h28"/>',
-bag:'<rect x="22" y="22" width="20" height="32" rx="6"/><path d="M26 22V10M32 22V8M38 22V12"/>'};
+const ICON={voucher:'<rect x="8" y="18" width="48" height="28" rx="4"/><path d="M22 18v28" stroke-dasharray="3 3"/><path d="M32 28h16M32 36h10"/>',
+flag:'<path d="M24 54V10"/><path d="M24 12l20 7-20 7"/><ellipse cx="24" cy="54" rx="12" ry="3"/>',
+radar:'<path d="M12 50a28 28 0 0 1 40 0"/><path d="M20 42a17 17 0 0 1 24 0"/><path d="M32 50 46 20"/><circle cx="32" cy="50" r="3"/>',
+club:'<path d="M40 8 28 44"/><path d="M28 44c-6 2-12 2-14 6s6 6 14 4 6-8 0-10z"/>',
+grip:'<rect x="26" y="6" width="12" height="30" rx="5"/><path d="M26 14h12M26 22h12M26 30h12"/><path d="M32 36v22"/>',
+wrench:'<path d="M42 10a10 10 0 0 0-10 13L12 43l6 6 20-20a10 10 0 0 0 13-10l-6 6-6-2-2-6z"/>',
+group:'<circle cx="22" cy="24" r="6"/><circle cx="42" cy="24" r="6"/><path d="M10 48c0-7 5-12 12-12s12 5 12 12M30 48c0-7 5-12 12-12s12 5 12 12"/>'};
 const P=[
-{id:'b1',cat:'Balls',ic:'ball',brand:'Titleist',name:'Pro V1 golf balls (12)',price:62,tag:'Coach’s pick',desc:'Tour-level spin and feel around the greens. The ball Henning plays.'},
-{id:'b2',cat:'Balls',ic:'ball',brand:'Srixon',name:'Soft Feel golf balls (12)',price:28,desc:'Low compression for more distance at moderate swing speeds.'},
-{id:'g1',cat:'Gloves',ic:'glove',brand:'TaylorMade',name:'Tour Preferred glove',price:24,desc:'Premium leather for a soft, secure grip in the Maltese heat.',sizes:['S','M','ML','L','XL']},
-{id:'w1',cat:'Wedges',ic:'wedge',brand:'Cleveland',name:'RTX wedge',price:169,desc:'Versatile grind for tight Maltese lies. Fit your loft and bounce first.',sizes:['50°','54°','58°','60°']},
-{id:'w2',cat:'Wedges',ic:'wedge',brand:'Titleist',name:'Vokey SM wedge',price:189,tag:'Fit recommended',desc:'Tour-proven grinds. Best bought after a wedge fitting.',sizes:['52°','56°','60°']},
-{id:'p1',cat:'Putters',ic:'putter',brand:'Scotty Cameron',name:'Studio putter',price:449,desc:'Precision-milled. Get it fitted for length, lie and loft.',sizes:['33"','34"','35"']},
-{id:'p2',cat:'Putters',ic:'putter',brand:'Ping',name:'Anser putter',price:299,desc:'The classic blade shape, with adjustable length.',sizes:['33"','34"','35"']},
-{id:'t1',cat:'Training aids',ic:'aid',brand:'Academy',name:'Alignment sticks (pair)',price:15,tag:'Best seller',desc:'The practice tool Henning uses in almost every lesson.'},
-{id:'t2',cat:'Training aids',ic:'aid',brand:'Academy',name:'Putting mirror',price:35,desc:'Check eye line and shoulder alignment at home.'},
-{id:'m1',cat:'Academy merch',ic:'cap',brand:'Golf Academy Malta',name:'Academy cap',price:22,desc:'Breathable cap with the Golf Academy Malta logo.'},
-{id:'m2',cat:'Academy merch',ic:'towel',brand:'Golf Academy Malta',name:'Tour towel',price:18,desc:'Microfibre towel with bag clip.'},
-{id:'m3',cat:'Academy merch',ic:'bag',brand:'Golf Academy Malta',name:'Junior starter set',price:199,desc:'Right-sized clubs and bag for juniors starting the Academy.',sizes:['Age 5–7','Age 8–10','Age 11–13']}];
+{id:'v1',cat:'Gift vouchers',ic:'voucher',brand:'Gift voucher',name:'Lesson voucher',price:70,tag:'Popular gift',desc:'A lesson with Henning, sent by email with a unique code. Valid for 12 months.',opts:[['Individual lesson',70],['Couple’s lesson',80],['FlightScope session',90],['5 + 1 lesson package',350]]},
+{id:'v2',cat:'Gift vouchers',ic:'voucher',brand:'Gift voucher',name:'Amount voucher',price:50,desc:'Any value, to spend on lessons, fitting or club services.',opts:[['€50',50],['€100',100],['€150',150],['€250',250]]},
+{id:'l1',cat:'Lessons & packages',ic:'flag',brand:'Coaching',name:'Individual lesson',price:70,desc:'45 minutes one-to-one with Henning, any level. Book your time after checkout.'},
+{id:'l2',cat:'Lessons & packages',ic:'flag',brand:'Coaching',name:'5 + 1 free lessons',price:350,tag:'Best value',desc:'Six individual lessons for the price of five. Any level.'},
+{id:'l3',cat:'Lessons & packages',ic:'flag',brand:'Coaching',name:'10 + 2 free lessons',price:650,desc:'Twelve individual lessons for the price of ten. Any level.'},
+{id:'l4',cat:'Lessons & packages',ic:'flag',brand:'Coaching',name:'Day of golf',price:120,desc:'Lessons with equipment and balls included, then stay and practise.',opts:[['Half day (2 × 45 min)',120],['Full day (4 × 45 min)',210]]},
+{id:'l5',cat:'Lessons & packages',ic:'group',brand:'Coaching',name:'Group coaching',price:35,desc:'60 minutes of instruction for 4 to 20 people. Price per person.'},
+{id:'f1',cat:'FlightScope & fitting',ic:'radar',brand:'FlightScope',name:'FlightScope session',price:90,tag:'Data-driven',desc:'60 minutes with full launch monitor data: club and ball speed, launch, spin and carry.'},
+{id:'f2',cat:'FlightScope & fitting',ic:'club',brand:'Custom fitting',name:'Club fitting',price:60,desc:'FlightScope and Ping fitting, matched to your swing.',opts:[['Putter fitting',60],['Wedge fitting',70],['Full bag fitting',150]]},
+{id:'c1',cat:'Club care',ic:'grip',brand:'Workshop',name:'Regripping',price:12,desc:'Fresh grips fitted in the pro shop workshop. Drop your clubs at the club and collect them ready to play. Price per club, grip included.',opts:[['Standard grip, per club',12],['Midsize grip, per club',14],['Putter grip',25],['Full set, 13 clubs',140]]},
+{id:'c2',cat:'Club care',ic:'wrench',brand:'Workshop',name:'Loft and lie check',price:45,desc:'Every iron and wedge checked and adjusted to your specification.'},
+{id:'c3',cat:'Club care',ic:'wrench',brand:'Workshop',name:'Reshafting',price:35,desc:'New shaft fitted to one club, labour only. Shaft priced after a fitting.'}];
 const euro=n=>'€'+n.toFixed(n%1?2:0);
 let cat='All';let cart=JSON.parse(localStorage.getItem('gam_cart')||'[]');let done=null;
 const $=id=>document.getElementById(id);
 const tile=p=>`<div style="aspect-ratio:4/3;border-radius:18px;background:#EEF4FB;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="96" height="96" viewBox="0 0 64 64" fill="none" stroke="#1F4FA3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${ICON[p.ic]}</svg></div>`;
 function save(){localStorage.setItem('gam_cart',JSON.stringify(cart));$('cartCount').textContent=cart.reduce((a,c)=>a+c.q,0)}
 function filters(){const cats=['All',...new Set(P.map(p=>p.cat))];$('filters').innerHTML=cats.map(c=>`<button type="button" data-cat="${c}" aria-pressed="${c===cat}" style="min-height:44px;padding:0 18px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer;${c===cat?'background:#0B1830;color:#fff;border:1px solid #0B1830':'background:#fff;color:#0B1830;border:1px solid #C9D5E4'}">${c}</button>`).join('')}
-function grid(){$('grid').innerHTML=P.filter(p=>cat==='All'||p.cat===cat).map(p=>`<article class="card" style="padding:16px;gap:10px;position:relative">${p.tag?`<span class="tag" style="position:absolute;top:28px;left:28px;background:#75BEE9;color:#0B1830">${p.tag}</span>`:''}${tile(p)}<p style="font-size:13px;font-weight:700;color:#1F4FA3;margin-top:6px">${p.brand}</p><h3 style="font-size:19px">${p.name}</h3><div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:10px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;color:#0B1830">${euro(p.price)}</span><button type="button" class="btn-line" data-view="${p.id}" style="cursor:pointer;min-height:44px">View</button></div></article>`).join('')}
-function quick(id){const p=P.find(x=>x.id===id);const d=$('qv');d.innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:28px;padding:28px">${tile(p)}<div style="display:flex;flex-direction:column;gap:14px"><p style="font-size:13px;font-weight:700;color:#1F4FA3">${p.brand} · ${p.cat}</p><h2 style="font-size:30px">${p.name}</h2><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:32px;font-weight:800;color:#0B1830">${euro(p.price)}</p><p style="line-height:1.6">${p.desc}</p>${p.sizes?`<label style="display:grid;gap:6px;font-weight:600;color:#0B1830;font-size:14px">Option<select id="qvSize" style="min-height:48px;border:1px solid #C9D5E4;border-radius:12px;padding:0 12px;font:inherit;background:#fff">${p.sizes.map(s=>`<option>${s}</option>`).join('')}</select></label>`:''}<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto"><button type="button" class="btn" data-add="${p.id}">Add to cart</button><button type="button" class="btn-line" data-qvclose style="cursor:pointer">Close</button></div><p style="font-size:13px">Free click &amp; collect at the Royal Malta Golf Club pro shop.</p></div></div>`;d.showModal()}
-function add(id){const p=P.find(x=>x.id===id);const s=$('qvSize')?$('qvSize').value:'';const k=id+'|'+s;const e=cart.find(c=>c.k===k);e?e.q++:cart.push({k,id,s,q:1});save();$('qv').close();openCart()}
-function totals(){const sub=cart.reduce((a,c)=>a+P.find(p=>p.id===c.id).price*c.q,0);const ship=cart.length&&$('ship')?.value==='delivery'&&sub<75?5:0;return{sub,ship,tot:sub+ship}}
-function drawCart(){if(done){$('cartBody').innerHTML=`<div style="text-align:center;padding:24px 0"><div style="width:64px;height:64px;border-radius:50%;background:#75BEE9;margin:0 auto 16px;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0B1830" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></div><h3 style="font-size:24px;margin-bottom:8px">Order placed!</h3><p style="line-height:1.6">Order <strong style="color:#0B1830">${done}</strong>. This is a demo, so nothing was charged.</p></div>`;$('cartFoot').innerHTML=`<button type="button" class="btn" data-continue style="width:100%">Continue shopping</button>`;return}
-if(!cart.length){$('cartBody').innerHTML='<p style="line-height:1.6">Your cart is empty. Add something from the shop to see how checkout works.</p>';$('cartFoot').innerHTML='';return}
-$('cartBody').innerHTML=cart.map((c,i)=>{const p=P.find(x=>x.id===c.id);return `<div style="display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #E3E9F1"><div style="width:72px;flex:none">${tile(p)}</div><div style="flex:1;display:grid;gap:6px"><p style="font-weight:700;color:#0B1830">${p.name}</p><p style="font-size:13px">${p.brand}${c.s?' · '+c.s:''}</p><div style="display:flex;align-items:center;gap:8px"><button type="button" aria-label="Fewer" data-q="${i}|-1" style="width:36px;height:36px;border-radius:50%;border:1px solid #C9D5E4;background:#fff;cursor:pointer">−</button><span style="min-width:20px;text-align:center;font-weight:700">${c.q}</span><button type="button" aria-label="More" data-q="${i}|1" style="width:36px;height:36px;border-radius:50%;border:1px solid #C9D5E4;background:#fff;cursor:pointer">+</button></div></div><p style="font-weight:700;color:#0B1830">${euro(p.price*c.q)}</p></div>`}).join('')+`<label style="display:grid;gap:6px;font-weight:600;color:#0B1830;font-size:14px;margin-top:18px">Delivery<select id="ship" style="min-height:48px;border:1px solid #C9D5E4;border-radius:12px;padding:0 12px;font:inherit;background:#fff"><option value="collect">Free click &amp; collect, Royal Malta Golf Club</option><option value="delivery">Delivery in Malta (€5, free over €75)</option></select></label>`;
+function grid(){$('grid').innerHTML=P.filter(p=>cat==='All'||p.cat===cat).map(p=>`<article class="card" style="padding:16px;gap:10px;position:relative">${p.tag?`<span class="tag" style="position:absolute;top:28px;left:28px;background:#75BEE9;color:#0B1830">${p.tag}</span>`:''}${tile(p)}<p style="font-size:13px;font-weight:700;color:#1F4FA3;margin-top:6px">${p.brand}</p><h3 style="font-size:19px">${p.name}</h3><div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:10px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-size:24px;font-weight:800;color:#0B1830">${p.opts?'<small style="font-size:14px;font-weight:600;color:#42506A">From </small>':''}${euro(p.price)}</span><button type="button" class="btn-line" data-view="${p.id}" style="cursor:pointer;min-height:44px">View</button></div></article>`).join('')}
+function quick(id){const p=P.find(x=>x.id===id);const d=$('qv');d.innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;padding:28px">${tile(p)}<div style="display:flex;flex-direction:column;gap:14px"><p style="font-size:13px;font-weight:700;color:#1F4FA3">${p.brand} · ${p.cat}</p><h2 style="font-size:30px">${p.name}</h2><p style="font-family:'Plus Jakarta Sans',sans-serif;font-size:32px;font-weight:800;color:#0B1830">${euro(p.price)}</p><p style="line-height:1.6">${p.desc}</p>${p.opts?`<label style="display:grid;gap:6px;font-weight:600;color:#0B1830;font-size:14px">Choose<select id="qvSize" style="min-height:48px;border:1px solid #C9D5E4;border-radius:12px;padding:0 12px;font:inherit;background:#fff">${p.opts.map((o,i)=>`<option value="${i}">${o[0]} · ${euro(o[1])}</option>`).join('')}</select></label>`:''}<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:auto"><button type="button" class="btn" data-add="${p.id}">Add to cart</button><button type="button" class="btn-line" data-qvclose style="cursor:pointer">Close</button></div><p style="font-size:13px">${p.cat==='Club care'?'Drop your clubs at the Royal Malta Golf Club pro shop.':p.cat==='Gift vouchers'?'Personalise it on the gift voucher page for a printable card.':'After checkout you get a code to pick your time online.'}</p></div></div>`;d.showModal()}
+function add(id){const p=P.find(x=>x.id===id);const oi=$('qvSize')?+$('qvSize').value:-1;const o=oi>=0?p.opts[oi]:null;const s=o?o[0]:'';const pr=o?o[1]:p.price;const k=id+'|'+s;const e=cart.find(c=>c.k===k);e?e.q++:cart.push({k,id,s,pr,q:1});save();$('qv').close();openCart()}
+function totals(){const sub=cart.reduce((a,c)=>a+c.pr*c.q,0);const ship=0;return{sub,ship,tot:sub+ship}}
+function drawCart(){if(done){$('cartBody').innerHTML=`<div style="text-align:center;padding:24px 0"><div style="width:64px;height:64px;border-radius:50%;background:#75BEE9;margin:0 auto 16px;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0B1830" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></div><h3 style="font-size:24px;margin-bottom:8px">Order placed!</h3><p style="line-height:1.6">Order <strong style="color:#0B1830">${done}</strong>. You would now get an email with your booking codes. This is a demo, so nothing was charged.</p></div>`;$('cartFoot').innerHTML=`<button type="button" class="btn" data-continue style="width:100%">Continue shopping</button>`;return}
+if(!cart.length){$('cartBody').innerHTML='<p style="line-height:1.6">Your cart is empty. Add a service to see how checkout works.</p>';$('cartFoot').innerHTML='';return}
+$('cartBody').innerHTML=cart.map((c,i)=>{const p=P.find(x=>x.id===c.id);return `<div style="display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #E3E9F1"><div style="width:72px;flex:none">${tile(p)}</div><div style="flex:1;display:grid;gap:6px"><p style="font-weight:700;color:#0B1830">${p.name}</p><p style="font-size:13px">${p.brand}${c.s?' · '+c.s:''}</p><div style="display:flex;align-items:center;gap:8px"><button type="button" aria-label="Fewer" data-q="${i}|-1" style="width:36px;height:36px;border-radius:50%;border:1px solid #C9D5E4;background:#fff;cursor:pointer">−</button><span style="min-width:20px;text-align:center;font-weight:700">${c.q}</span><button type="button" aria-label="More" data-q="${i}|1" style="width:36px;height:36px;border-radius:50%;border:1px solid #C9D5E4;background:#fff;cursor:pointer">+</button></div></div><p style="font-weight:700;color:#0B1830">${euro(c.pr*c.q)}</p></div>`}).join('')+`<p style="font-size:14px;line-height:1.6;margin-top:18px;background:#F6F8FB;border-radius:12px;padding:14px">Nothing is posted. Lessons and fittings come with a booking code, vouchers arrive by email, and club work is done at the Royal Malta Golf Club pro shop.</p>`;
 foot()}
-function foot(){const t=totals();$('cartFoot').innerHTML=`<div style="display:grid;gap:6px;margin-bottom:16px"><div style="display:flex;justify-content:space-between"><span>Subtotal</span><span>${euro(t.sub)}</span></div><div style="display:flex;justify-content:space-between"><span>Delivery</span><span>${t.ship?euro(t.ship):'Free'}</span></div><div style="display:flex;justify-content:space-between;font-weight:800;color:#0B1830;font-size:20px"><span>Total</span><span>${euro(t.tot)}</span></div></div><button type="button" class="btn" data-checkout style="width:100%">Checkout (demo) · ${euro(t.tot)}</button><p style="font-size:12px;margin-top:10px;text-align:center">Secure card payment would open here. Demo only.</p>`}
+function foot(){const t=totals();$('cartFoot').innerHTML=`<div style="display:grid;gap:6px;margin-bottom:16px"><div style="display:flex;justify-content:space-between"><span>Subtotal</span><span>${euro(t.sub)}</span></div><div style="display:flex;justify-content:space-between;font-weight:800;color:#0B1830;font-size:20px"><span>Total</span><span>${euro(t.tot)}</span></div></div><button type="button" class="btn" data-checkout style="width:100%">Checkout (demo) · ${euro(t.tot)}</button><p style="font-size:12px;margin-top:10px;text-align:center">Secure card payment would open here. Demo only.</p>`}
 function openCart(){$('drawer').style.display='block';$('drawer').setAttribute('aria-hidden','false');drawCart()}
 function closeCart(){$('drawer').style.display='none';$('drawer').setAttribute('aria-hidden','true')}
 document.addEventListener('click',e=>{const t=e.target.closest('button,[data-close]');if(!t)return;
