@@ -35,6 +35,10 @@ html{scroll-behavior:smooth}img{max-width:100%}
 .fl{display:grid;gap:6px;font-weight:600;color:#0B1830;font-size:14px}.fl input,.fl textarea{min-height:48px;border:1px solid #C9D5E4;border-radius:12px;padding:0 14px;font:inherit;font-weight:400}.fl textarea{padding:12px 14px;resize:vertical}
 button:disabled{cursor:not-allowed}
 @media (max-width:700px){[style*="grid-column:span 2"]{grid-column:auto!important}}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;display:block}
+.giftband{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.giftband{grid-template-columns:1fr;gap:40px}}
 </style>
 </head>
 <body>
@@ -129,14 +133,36 @@ button:disabled{cursor:not-allowed}
 </div>
 </section>
 
-<section aria-label="Photos" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;padding:0 8px">
-<img src="img/gallery-1.jpg" alt="Junior golfers with trophies" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px">
-<img src="img/gallery-2.jpg" alt="Juniors celebrating on the course" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px">
-<img src="img/gallery-4.jpg" alt="Player chipping onto the green" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px">
-<img src="img/gallery-5.jpg" alt="Juniors walking the fairway with their bags" style="width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px">
+<section aria-labelledby="life-h" style="max-width:1280px;margin:0 auto;padding:0 24px 112px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:32px">
+<div><p class="eyebrow">Life at the academy</p><h2 id="life-h" style="font-size:clamp(32px,3.6vw,48px)">On the course with us</h2></div>
+<a class="btn-line" href="junior-golf.html">See the Junior Academy</a>
+</div>
+<div class="gallery">
+<img src="img/gallery-1.jpg" alt="Junior golfers with trophies">
+<img src="img/gallery-2.jpg" alt="Juniors celebrating on the course">
+<img src="img/gallery-4.jpg" alt="Player chipping onto the green">
+<img src="img/gallery-5.jpg" alt="Juniors walking the fairway with their bags">
+</div>
 </section>
 
-<section style="max-width:1280px;margin:0 auto;padding:0 24px 112px"><div style="position:relative;overflow:hidden;border-radius:28px;background:#0B1830;padding:clamp(32px,5vw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px"><img src="img/banner-teeball.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3"><div style="position:relative;max-width:620px"><p class="eyebrow" style="color:#9FD3F2">Gift vouchers</p><h2 style="color:#fff;font-size:clamp(30px,3.4vw,46px);margin-bottom:12px">Give the gift of better golf</h2><p style="color:#E4ECF6;font-size:18px;line-height:1.6">Lesson or amount vouchers, sent by email in minutes. Perfect for Christmas and birthdays.</p></div><div style="position:relative;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="vouchers.html">Buy a voucher</a><a class="btn-ghost" href="shop.html">Visit the shop</a></div></div></section>
+<section aria-labelledby="gift-h" style="background:#F6F8FB">
+<div class="giftband" style="max-width:1280px;margin:0 auto;padding:112px 24px">
+<div>
+<p class="eyebrow">Gift vouchers</p>
+<h2 id="gift-h" style="font-size:clamp(32px,3.6vw,48px);margin-bottom:16px">Give the gift of better golf</h2>
+<p style="font-size:18px;line-height:1.6;margin-bottom:28px;max-width:520px">A lesson with Henning or any amount, sent by email in minutes with a personal message. Valid for 12 months.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="vouchers.html">Buy a voucher</a><a class="btn-line" href="shop.html">Visit the shop</a></div>
+</div>
+<a href="vouchers.html" aria-label="Create a gift voucher" style="display:block;text-decoration:none;position:relative;aspect-ratio:16/10;border-radius:24px;overflow:hidden;background:#0B1830;box-shadow:0 30px 60px rgba(11,24,48,.18)">
+<img src="img/hero-course.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35">
+<div style="position:absolute;inset:0;padding:clamp(20px,3.5vw,36px);display:flex;flex-direction:column;justify-content:space-between;color:#fff">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:18px">Golf Academy <span style="color:#75BEE9">Malta</span></span><span style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9FD3F2">Gift voucher</span></div>
+<div><p style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(24px,3vw,36px);color:#fff">Individual lesson</p><p style="color:#C9D6E6;margin-top:4px">45 min with Henning · €70</p></div>
+<div style="display:flex;justify-content:space-between;font-size:13px;color:#C9D6E6"><span>For you, from us</span><span style="font-family:monospace">GAM-XXXX-XXXX</span></div>
+</div></a>
+</div>
+</section>
 <section style="max-width:1280px;margin:0 auto;padding:112px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:64px">
 <div><p class="eyebrow">Booking in 3 steps</p><h2 style="font-size:clamp(34px,3.6vw,50px);margin-bottom:32px">From click to first swing in under a minute</h2>
 <ol style="list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:2px solid #75BEE9">
